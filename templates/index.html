@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sportz Media</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏆 Sportz Media</h1>
+        <p>Train Like Your Favorite Professional Athlete</p>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <h2>AI Workout Generator</h2>
+            <p>
+                Search for a professional athlete and enter your training goal.
+                Our AI will suggest workouts inspired by that athlete and explain
+                why they match your goal.
+            </p>
+        </section>
+
+        <section class="search-box">
+
+            <label for="athlete">Professional Athlete</label>
+            <input
+                type="text"
+                id="athlete"
+                placeholder="Example: LeBron James"
+            >
+
+            <label for="goal">Training Goal</label>
+            <input
+                type="text"
+                id="goal"
+                placeholder="Example: Improve speed"
+            >
+
+            <button id="generateBtn">
+                Generate AI Workout
+            </button>
+
+        </section>
+
+        <section class="results">
+
+            <h2>Workout Recommendation</h2>
+
+            <div id="output">
+                <p>Your AI workout will appear here.</p>
+            </div>
+
+        </section>
+
+        <section class="about">
+
+            <h2>About Sportz Media</h2>
+
+            <p>
+                Sportz Media is an AI sports training app that helps athletes
+                improve by learning from professional athletes.
+            </p>
+
+            <h3>How It Works</h3>
+
+            <ol>
+                <li>Search for a professional athlete.</li>
+                <li>Enter your training goal.</li>
+                <li>Receive AI-generated workouts.</li>
+                <li>Learn why each workout matches your goal.</li>
+            </ol>
+
+            <h3>Important Note</h3>
+
+            <p>
+                AI can make mistakes. Always train safely and follow the advice
+                of your coach or trainer.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sportz Media | AI Sports Training App</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
